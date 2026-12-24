@@ -2,7 +2,7 @@
 
 A tutor that lives on your Mac. Hold **control + option**, ask about anything on your screen, and Aria answers out loud while drawing on the screen itself: rings, arrows, labels and small diagrams.
 
-**Download:** see [Releases](../../releases/latest). Get `Hey Aria-1.1.0-universal.dmg` (Apple Silicon and Intel Macs, macOS 13 or later).
+**Download:** see [Releases](../../releases/latest). Get `Hey.Aria-1.1.0-universal.dmg` (Apple Silicon and Intel Macs, macOS 13 or later).
 
 ## Install
 
